@@ -25,3 +25,5 @@ I am a driven Software Engineering student specializing in building high-perform
 ---
 
 ## 📊 Let's Connect!
+* **LinkedIn:** [linkedin.com/in/yonathan-dilnesa-93272736b](https://linkedin.com/in/yonathan-dilnesa-93272736b)
+* **GitHub:** [github.com/yonidilu](https://github.com/yonidilu)
